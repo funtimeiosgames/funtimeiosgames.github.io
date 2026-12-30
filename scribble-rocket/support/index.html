@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Scribble Rocket support</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;800&family=Patrick+Hand&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdf9ec,#141a38);--ink:light-dark(#2d2a3a,#f6f1e1);--rule:light-dark(#cfe0ee,#2b3563);--link:light-dark(#2c4a8c,#a9ddf5);--card:light-dark(#fff,#1e2750);--mark:#fbc93a;--red:light-dark(#e4483b,#ff8d80);--hero:#1b2145}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Patrick Hand","Chalkboard SE","Comic Sans MS",cursive;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,56px)}h2{font-size:32px}h3{font-size:24px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:66ch}p:last-child{margin-bottom:0}
+a{color:var(--link);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+header{background:var(--hero);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;border-bottom:3px solid #2d2a3a}
+header>div{padding:40px 5vw}header p{font-size:19px;margin-top:16px;max-width:44ch}header .small{font-size:15px}header a{color:#fff}
+header img{width:100%;height:clamp(300px,40vw,480px);object-fit:cover;display:block}
+main{max-width:1120px;margin:auto;padding:12px max(5vw,16px) 40px}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;padding:34px 0;border-bottom:2px solid var(--rule)}
+section:last-child{border:0}
+ul,ol{margin:0 0 12px;padding-left:1.3em;max-width:66ch}li{margin-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:0 0 14px}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:2px solid var(--rule)}th{font-weight:800}
+.mail{font-size:22px;overflow-wrap:anywhere}
+.qa{display:grid;gap:26px}
+footer{background:var(--hero);color:#fff;padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 28px}footer a{color:#fff}
+@media(max-width:700px){header{grid-template-columns:minmax(0,1fr)}header img{order:-1;height:290px}header>div{padding:26px max(5vw,16px) 32px}section{grid-template-columns:minmax(0,1fr);padding:28px 0}}
+</style></head><body>
+<header><div><h1>Scribble Rocket help and support</h1><p>Answers to common questions, and how to reach us if yours isn’t here.</p></div><img src="art.jpg" alt="The lander on the Moon beside a smiling flag, with Earth in the sky"></header>
+<main><section><h2>Write to us</h2><div><p class="mail"><a href="mailto:funtimeiosgames@gmail.com">funtimeiosgames@gmail.com</a></p><p>It helps to say which iPhone or iPad you have, which iOS or iPadOS version it runs, and what happened just before the problem. A screenshot is useful too.</p></div></section><section><h2>Ads and purchases</h2><div><div class="qa"><div><h3>I bought “Remove Ads” but still see ads</h3><ol><li>Check that you are signed in to the App Store with the Apple Account that made the purchase.</li><li>In the workshop, tap the “...” button at the top.</li><li>Tap “Restore purchase”.</li></ol><p>This is also how you remove the ads on your other devices. You won’t be charged again.</p></div><div><h3>It says “Waiting for approval”</h3><p>The purchase needs a parent or guardian to approve it. The ads go away once they do.</p></div><div><h3>I’d like a refund</h3><p>Apple handles payments and refunds. <a href="https://support.apple.com/en-us/118223">Ask Apple for a refund</a>.</p></div><div><h3>How do I change my ad privacy choices?</h3><p>Tap “...” in the workshop, then “Ad privacy choices”. It appears only in places where the law requires that choice.</p></div></div></div></section><section><h2>Your saved game</h2><div><div class="qa"><div><h3>Can I move my progress to another device?</h3><p>The game is saved only on the device you play on, and it does not sync between devices. Deleting the game erases your progress. “Remove Ads” can always be restored.</p></div><div><h3>How do I start again from day 1?</h3><p>Tap “...”, then “Start over”. This erases your money and upgrades and can’t be undone. It doesn’t affect “Remove Ads”.</p></div></div></div></section><section><h2>Playing</h2><div><div class="qa"><div><h3>How do I steer?</h3><p>Tap to launch, then hold and slide left or right.</p></div><div><h3>What happens when I run out of fuel?</h3><p>You drift down for a few seconds and can still steer. Catch a floating fuel can to keep climbing. A parachute from the workshop gives you longer and sends more cans.</p></div><div><h3>How do I land on the Moon?</h3><p>Hold to fire the engine and slow down, and slide to steer. Touch down gently.</p></div><div><h3>How do I turn the sound off?</h3><p>Tap “...” in the workshop, then “Turn sound off”.</p></div><div><h3>Do I need the internet?</h3><p>No. You only need a connection to buy or restore “Remove Ads”.</p></div><div><h3>Which devices does it work on?</h3><p>iPhones with iOS 17 or later and iPads with iPadOS 17 or later.</p></div></div></div></section></main>
+<footer><span>Scribble Rocket: Space Cadet</span><a href="../privacy/">Privacy policy</a></footer>
+</body></html>
